@@ -1,5 +1,5 @@
 S#!/bin/bash
-echo "=== INFORMACIÓ DE LA MÀQUINA ==="
+echo "=== INFORMACIÓ DE LA MÀQUINA -- Yu Pan Propietari -- ==="
 hostname
 uname -a
 echo "=== ÚS DE DISC DE LA PARTICIÓ ==="
